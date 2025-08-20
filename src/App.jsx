@@ -2,7 +2,7 @@ import React from "react";
 import About from "./components/About/About";
 import NavBar from "./components/NavBar/NavBar";
 import BlurBlob from "./BlurBlob";
-import Skills from "./components/Skills/skills";
+import Skills from "./components/Skills/Skills";
 import Experience from "./components/Experience/Experience";
 import Work from "./components/Work/Work";
 import Education from "./components/Education/Education";
